@@ -6,7 +6,5 @@ use PHPFramework\Controller;
 
 class BaseController extends Controller
 {
-
     
-
 }

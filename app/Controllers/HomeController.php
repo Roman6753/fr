@@ -1,20 +1,20 @@
 <?php
 
-namespace App\Controllers;
+    namespace App\Controllers;
 
-class HomeController extends BaseController 
-{
 
-    public function index()
+    class HomeController extends BaseController
     {
-        return view('home', 
-            ['title' => 'Home page',
-        ]);
-    }
+        public function index()
+        {
+            return view('home', [
+                'title' => 'Home Page'
+                ]);
+        }
 
-    public function contact()
-    {
-        return 'Contact page';
+        public function test2()
+        {
+            return 'test2';
+        }
+        
     }
-
-}
